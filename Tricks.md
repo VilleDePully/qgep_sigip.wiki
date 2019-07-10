@@ -4,7 +4,7 @@ Welcome to the qgep_sigip wiki!
 
 Export de la configuration
 
-`export PGSERVICE=qgep_pocport`
+`export PGSERVICE=qgep_poc`
 
 Correction du PATH pour pirogue
 
